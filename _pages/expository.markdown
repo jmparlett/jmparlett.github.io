@@ -34,6 +34,6 @@ In Summer of 2025 there was a seminar run to prepare for the algebra qual. Psets
 {:.bullets}
 
 ## Other Qual Resources
-- See [Seth Nelson's website](https://srnelson1.github.io/qual_prep/) for analysis qual solutions.
+- See [Seth Nelson's website](https://srnelson1.github.io/qual_prep/) for real analysis, complex analysis, and algebra qual solutions.
 - See [Delaney Morgan's website](https://sites.google.com/view/delaney-morgan/home?authuser=0) for topology qual solutions
 - See [Zack Garza's website](https://quals.dzackgarza.com/) various resources for all of the quals.
